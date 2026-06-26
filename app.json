@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "PhotoOrg",
+    "slug": "photoorg",
+    "description": "Cross-platform offline photo organization and labeling app",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.photoorg.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "PhotoOrg uses the camera to capture photos into local offline projects.",
+        "NSPhotoLibraryUsageDescription": "PhotoOrg imports selected photos into local offline projects.",
+        "NSPhotoLibraryAddUsageDescription": "PhotoOrg can save organized photos locally on this device.",
+        "NSMicrophoneUsageDescription": "PhotoOrg may request microphone access from the camera system while taking photos."
+      }
+    },
+    "android": {
+      "package": "com.photoorg.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "scheme": "photoorg",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos",
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera",
+          "cameraRollPermission": "Allow $(PRODUCT_NAME) to access your photos"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "507d0260-a220-4676-b5dc-337f49fccade"
+      }
+    }
+  }
+}
